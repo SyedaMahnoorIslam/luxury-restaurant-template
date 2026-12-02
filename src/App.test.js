@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import CartDrawer from './components/CartDrawer';
 import MenuCard from './components/MenuCard';
@@ -68,4 +69,13 @@ test('customers can update a cart, validate checkout, and prepare a WhatsApp ord
     expect(openWhatsApp).not.toHaveBeenCalled();
   }
   openWhatsApp.mockRestore();
+=======
+import { render, screen } from '@testing-library/react';
+import App from './App';
+
+test('renders learn react link', () => {
+  render(<App />);
+  const linkElement = screen.getByText(/learn react/i);
+  expect(linkElement).toBeInTheDocument();
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 });

@@ -82,6 +82,10 @@ const Hero = ({
   headline        = 'Experience Culinary\nExcellence',
   subtext         = 'Discover premium flavors, exceptional hospitality and unforgettable dining experiences crafted for the most discerning guests.',
   backgroundImage = 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=90',
+<<<<<<< HEAD
+=======
+  whatsappNumber  = '+1234567890',
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 }) => {
   const sectionRef = useRef(null);
 
@@ -107,7 +111,11 @@ const Hero = ({
           src={backgroundImage}
           alt=""
           className="h-full w-full object-cover object-center"
+<<<<<<< HEAD
           fetchPriority="high"
+=======
+          fetchpriority="high"
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
           decoding="async"
         />
         {/* Cinematic overlays — dark vignette layers */}

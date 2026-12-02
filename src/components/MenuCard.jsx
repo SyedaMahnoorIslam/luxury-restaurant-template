@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useCart } from '../context/CartContext';
@@ -17,6 +18,12 @@ const MenuCard = ({ item }) => {
     setAdded(true);
   };
 
+=======
+import React from 'react';
+import { motion } from 'framer-motion';
+
+const MenuCard = ({ item }) => {
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
   return (
     <motion.article
       whileHover={{ y: -5 }}
@@ -52,6 +59,7 @@ const MenuCard = ({ item }) => {
            style={{ fontFamily: "'Inter', sans-serif" }}>
           {item.description}
         </p>
+<<<<<<< HEAD
         <button
           type="button"
           onClick={handleAdd}
@@ -61,6 +69,8 @@ const MenuCard = ({ item }) => {
           <span aria-hidden="true">{added ? '✓' : '+'}</span>
           {added ? 'Added to Cart' : 'Add to Cart'}
         </button>
+=======
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
       </div>
 
       {/* Bottom glow on hover */}

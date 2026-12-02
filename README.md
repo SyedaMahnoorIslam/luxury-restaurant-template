@@ -88,6 +88,7 @@ The template is fully responsive and optimized for:
 * Tablet
 * Mobile Devices
 
+<<<<<<< HEAD
 ## 🛒 WhatsApp Ordering
 
 The menu and signature dish cards support a persistent shopping cart, quantity
@@ -119,6 +120,8 @@ directly as the source for cart and order totals.
 4. Submit a complete order. WhatsApp opens with the cart and customer details
    in the message; press **Send** in WhatsApp to submit it.
 
+=======
+>>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 ---
 
 ## 🎯 Purpose

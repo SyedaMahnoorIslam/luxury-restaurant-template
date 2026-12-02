@@ -226,7 +226,8 @@ const Navbar = ({
             WhatsApp
           </motion.a>
         </div>
-
+<>
+</>
         {/* ── Mobile Hamburger ──────────────────────────── */}
         <div className="flex items-center gap-2 lg:hidden">
           <button

@@ -1,10 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaWhatsapp, FaInstagram, FaMapMarkerAlt, FaPhoneAlt, FaClock } from 'react-icons/fa';
-<<<<<<< HEAD
 import { RESTAURANT_CONTACT_PHONE, RESTAURANT_WHATSAPP_NUMBER } from '../config/restaurant';
-=======
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -44,7 +41,6 @@ const Footer = () => {
               <a href="#reservation" className="btn-primary">
                 Reserve a Table
               </a>
-<<<<<<< HEAD
               <a
                 href={RESTAURANT_WHATSAPP_NUMBER ? `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}` : '#'}
                 onClick={(event) => { if (!RESTAURANT_WHATSAPP_NUMBER) event.preventDefault(); }}
@@ -53,9 +49,6 @@ const Footer = () => {
                 rel="noreferrer"
                 className="btn-outline"
               >
-=======
-              <a href="https://wa.me/923001234567" target="_blank" rel="noreferrer" className="btn-outline">
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                 <FaWhatsapp className="w-4 h-4" />
                 WhatsApp Us
               </a>
@@ -96,11 +89,7 @@ const Footer = () => {
             {/* Socials */}
             <div className="flex items-center gap-3">
               {[
-<<<<<<< HEAD
                 { href: RESTAURANT_WHATSAPP_NUMBER ? `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}` : '#', icon: <FaWhatsapp className="w-4 h-4" />, label: 'WhatsApp' },
-=======
-                { href: 'https://wa.me/923001234567', icon: <FaWhatsapp className="w-4 h-4" />, label: 'WhatsApp' },
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                 { href: 'https://instagram.com', icon: <FaInstagram className="w-4 h-4" />, label: 'Instagram' },
               ].map((social) => (
                 <a
@@ -108,12 +97,9 @@ const Footer = () => {
                   href={social.href}
                   target="_blank"
                   rel="noreferrer"
-<<<<<<< HEAD
                   onClick={(event) => {
                     if (social.label === 'WhatsApp' && !RESTAURANT_WHATSAPP_NUMBER) event.preventDefault();
                   }}
-=======
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                   aria-label={social.label}
                   className="w-9 h-9 bg-[#D4AF37]/10 border border-[#D4AF37]/20 flex items-center justify-center text-[#D4AF37] transition-all duration-300 hover:bg-[#D4AF37] hover:text-[#0F0F0F]"
                 >
@@ -159,11 +145,7 @@ const Footer = () => {
                 },
                 {
                   icon: <FaPhoneAlt className="w-3.5 h-3.5 text-[#D4AF37] flex-shrink-0" />,
-<<<<<<< HEAD
                   text: RESTAURANT_CONTACT_PHONE,
-=======
-                  text: '+92 300 1234567',
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                 },
                 {
                   icon: <FaClock className="w-3.5 h-3.5 text-[#D4AF37] flex-shrink-0" />,

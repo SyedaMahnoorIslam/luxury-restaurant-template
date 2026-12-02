@@ -1,9 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-<<<<<<< HEAD
 import { RESTAURANT_CONTACT_PHONE } from '../config/restaurant';
-=======
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 
 const inputClass = `
   w-full bg-[#0F0F0F] border border-white/10 text-white text-sm
@@ -89,11 +86,7 @@ const Reservation = ({
                     </svg>
                   ),
                   label: 'Contact',
-<<<<<<< HEAD
                   value: RESTAURANT_CONTACT_PHONE,
-=======
-                  value: '+92 300 1234567',
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                 },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4">

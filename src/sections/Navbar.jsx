@@ -1,16 +1,9 @@
-<<<<<<< HEAD
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { FaShoppingBag, FaWhatsapp } from 'react-icons/fa';
 import { HiMenu, HiX } from 'react-icons/hi';
 import { RESTAURANT_WHATSAPP_NUMBER } from '../config/restaurant';
 import { useCart } from '../context/CartContext';
-=======
-import React, { useEffect, useRef, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { FaWhatsapp } from 'react-icons/fa';
-import { HiMenu, HiX } from 'react-icons/hi';
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 
 const defaultLinks = [
   { label: 'Home', href: '#home' },
@@ -63,7 +56,6 @@ const FlameIcon = () => (
 const Navbar = ({
   brand = 'Luxury',
   links = defaultLinks,
-<<<<<<< HEAD
   logoText,
 }) => {
   const { itemCount, openCart } = useCart();
@@ -79,31 +71,6 @@ const Navbar = ({
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-=======
-  whatsappNumber = '+1234567890',
-  logoText,
-}) => {
-  const [isOpen, setIsOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-  const [activeLink, setActiveLink] = useState('#home');
-  const rafRef = useRef(null);
-
-  /* Scroll detection — throttled via rAF */
-  useEffect(() => {
-    const onScroll = () => {
-      if (rafRef.current) return;
-      rafRef.current = requestAnimationFrame(() => {
-        setScrolled(window.scrollY > 50);
-        rafRef.current = null;
-      });
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-      if (rafRef.current) cancelAnimationFrame(rafRef.current);
-    };
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
   }, []);
 
   /* Close mobile menu on resize to desktop */
@@ -113,40 +80,20 @@ const Navbar = ({
     return () => window.removeEventListener('resize', onResize);
   }, []);
 
-<<<<<<< HEAD
   const whatsappHref = RESTAURANT_WHATSAPP_NUMBER
     ? `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}`
     : null;
-=======
-  const whatsappHref = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`;
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 
   return (
     <motion.header
       variants={navbarVariants}
       initial="hidden"
       animate="visible"
-<<<<<<< HEAD
       className={[
         'fixed top-0 left-0 right-0 z-50',
         'transition-all duration-300 ease-in-out',
         scrolled
           ? 'bg-[#171717]/90 backdrop-blur-xl backdrop-saturate-150 border-b border-white/10 shadow-[0_6px_24px_rgba(0,0,0,0.35)]'
-=======
-      // className={[
-      //   'fixed top-0 left-0 right-0 z-50',
-      //   'transition-all duration-500 ease-in-out',
-      //   scrolled
-      //     ? 'bg-black/30 backdrop-blur-xl backdrop-saturate-150 border-b border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.45)]'
-      //     // 'bg-black/40 backdrop-blur-md border-b border-white/10 shadow-[0_4px_24px_rgba(0,0,0,0.4)]'
-      //     : 'bg-transparent border-b border-transparent',
-      // ].join(' ')}
-      className={[
-        'fixed top-0 left-0 right-0 z-50',
-        'transition-all duration-300',
-        scrolled
-          ? 'bg-black/60 backdrop-blur-xl border-b border-white/10 shadow-lg'
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
           : 'bg-transparent',
       ].join(' ')}
     >
@@ -227,7 +174,6 @@ const Navbar = ({
 
         {/* ── Desktop CTAs ──────────────────────────────── */}
         <div className="hidden lg:flex items-center gap-3">
-<<<<<<< HEAD
           <button
             type="button"
             onClick={openCart}
@@ -239,8 +185,6 @@ const Navbar = ({
               {itemCount}
             </span>
           </button>
-=======
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
           {/* Reserve Table */}
           <motion.a
             href="#reservation"
@@ -260,14 +204,10 @@ const Navbar = ({
 
           {/* WhatsApp */}
           <motion.a
-<<<<<<< HEAD
             href={whatsappHref || '#'}
             onClick={(event) => { if (!whatsappHref) event.preventDefault(); }}
             aria-disabled={!whatsappHref}
             title={!whatsappHref ? 'Configure the restaurant WhatsApp number to enable this link' : undefined}
-=======
-            href={whatsappHref}
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
             target="_blank"
             rel="noreferrer"
             aria-label="Contact on WhatsApp"
@@ -288,7 +228,6 @@ const Navbar = ({
         </div>
 
         {/* ── Mobile Hamburger ──────────────────────────── */}
-<<<<<<< HEAD
         <div className="flex items-center gap-2 lg:hidden">
           <button
             type="button"
@@ -338,46 +277,6 @@ const Navbar = ({
             </AnimatePresence>
           </button>
         </div>
-=======
-        <button
-          type="button"
-          aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={isOpen}
-          onClick={() => setIsOpen((p) => !p)}
-          className={[
-            'relative inline-flex h-10 w-10 items-center justify-center lg:hidden',
-            'border border-white/10 bg-[#171717]',
-            'text-white transition-all duration-300',
-            'hover:border-[#D4AF37]/40 hover:text-[#D4AF37]',
-          ].join(' ')}
-        >
-          <AnimatePresence mode="wait" initial={false}>
-            {isOpen ? (
-              <motion.span
-                key="x"
-                custom={1}
-                variants={iconVariants}
-                initial="enter"
-                animate="center"
-                exit="exit"
-              >
-                <HiX className="h-[18px] w-[18px]" />
-              </motion.span>
-            ) : (
-              <motion.span
-                key="menu"
-                custom={-1}
-                variants={iconVariants}
-                initial="enter"
-                animate="center"
-                exit="exit"
-              >
-                <HiMenu className="h-[18px] w-[18px]" />
-              </motion.span>
-            )}
-          </AnimatePresence>
-        </button>
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
       </div>
 
       {/* ── Mobile Drawer ─────────────────────────────────── */}
@@ -452,7 +351,6 @@ const Navbar = ({
                 </a>
 
                 <a
-<<<<<<< HEAD
                   href={whatsappHref || '#'}
                   onClick={(event) => {
                     setIsOpen(false);
@@ -461,12 +359,6 @@ const Navbar = ({
                   aria-disabled={!whatsappHref}
                   target="_blank"
                   rel="noreferrer"
-=======
-                  href={whatsappHref}
-                  target="_blank"
-                  rel="noreferrer"
-                  onClick={() => setIsOpen(false)}
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                   className={[
                     'flex w-full items-center justify-center gap-2 py-3.5',
                     'bg-[#22C55E] text-white',

@@ -1,10 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaMapMarkerAlt, FaPhoneAlt, FaClock, FaInstagram, FaWhatsapp } from 'react-icons/fa';
-<<<<<<< HEAD
 import { RESTAURANT_CONTACT_PHONE, RESTAURANT_WHATSAPP_NUMBER } from '../config/restaurant';
-=======
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
 
 const fadeUp = {
   hidden: { opacity: 0, y: 32 },
@@ -16,11 +13,7 @@ const fadeUp = {
 
 const Location = ({
   address = 'Shahi Road, Officers Colony, Rahim Yar Khan',
-<<<<<<< HEAD
   phone = RESTAURANT_CONTACT_PHONE,
-=======
-  phone = '+92 300 1234567',
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
   hours = 'Mon – Sun: 12:00 PM – 1:00 AM',
   mapSrc = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3420.483637728339!2d70.33848297555568!3d28.420251682439333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3921d095220cb8eb%3A0xc3403cb2f9f0519f!2sOfficers%20Colony%2C%20Rahim%20Yar%20Khan%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus',
 }) => {
@@ -141,13 +134,9 @@ const Location = ({
               </p>
               <div className="flex items-center gap-3">
                 <a
-<<<<<<< HEAD
                   href={RESTAURANT_WHATSAPP_NUMBER ? `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}` : '#'}
                   onClick={(event) => { if (!RESTAURANT_WHATSAPP_NUMBER) event.preventDefault(); }}
                   aria-disabled={!RESTAURANT_WHATSAPP_NUMBER}
-=======
-                  href="https://wa.me/923001234567"
->>>>>>> 4ad084c4a6366a57d65c57383c6c4bdc426a86a1
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 bg-[#D4AF37]/10 border border-[#D4AF37]/20 px-4 py-2.5 text-xs text-[#D4AF37] transition-all duration-300 hover:bg-[#D4AF37]/20"

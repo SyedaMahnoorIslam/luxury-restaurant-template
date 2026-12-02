@@ -1,0 +1,4 @@
+/* App-level overrides — keep minimal; all design tokens live in index.css */
+.app-shell {
+  min-height: 100vh;
+}
